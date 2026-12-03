@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8043005,
       "digest": "sha256:19d6ffc02de79081e59e4c2f6d2fc1f8a0064d37e043c24a5ac48c456aec31c2",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:23Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_android_aarch64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2511,
       "digest": "sha256:51adb3243d3ac36a14bc3bd4173ec70866ac5ff327ca3d5250971f285b825105",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:22Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_checksums.txt"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7623491,
       "digest": "sha256:7e11aec19da85bc78b14b0a708e2efd8ca00490518e75cc14d1ea8252fca1e8c",
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:23Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_linux_aarch64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 7966765,
       "digest": "sha256:51c7dba485185e8db114f9fd4918bb1c10bdc9dece9cb39513f0a83e9b533bf8",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:23Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_linux_armv7.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 8550758,
       "digest": "sha256:4695df5d27a181d88a5bc40dd125bc3a3b4b2b3ae442940d1684fef0245af4e9",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:23Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_linux_x86_64.deb"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 8520909,
       "digest": "sha256:395b9fb17042f275daf53cd4bea0eb6cb5cc90e9dba3bcc13039162d45a6c6f2",
-      "download_count": 235,
+      "download_count": 308,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:23Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_linux_x86_64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 7996552,
       "digest": "sha256:3495b813620a9f1a5bd7be695fe93e6cf1bfe0643d9b7fa9d87a36485d66afe2",
-      "download_count": 28,
+      "download_count": 37,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:23Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_macos_aarch64.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 7628169,
       "digest": "sha256:ae50db62929afcf4b294dca86224eb9e904811f8121d201c4a2e7c488519341f",
-      "download_count": 55,
+      "download_count": 63,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:23Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_windows_aarch64.zip"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 8298038,
       "digest": "sha256:1c04c52d82412280d48d63d14f18b9477281e5722e7c59a868b8d9c9349b1d87",
-      "download_count": 50,
+      "download_count": 55,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:23Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_windows_i386.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 8662408,
       "digest": "sha256:c2e87636ba4dc0aee2e246f331c45b194fd0e305b08598647a5e2c6fbebc4c53",
-      "download_count": 356,
+      "download_count": 503,
       "created_at": "2026-11-29T03:21:22Z",
       "updated_at": "2026-11-29T03:21:23Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.28/tssh_0.1.28_windows_x86_64.zip"
