@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: trzsz-ssh
   visiblename: trzsz-ssh
-  version: 0.1.28
+  version: 0.1.29
   origversion: null
   status: newest
   summary: Highly OpenSSH-compatible client with extended features
@@ -31,9 +31,20 @@
 - repo: nix_stable_26_05
   srcname: trzsz-ssh
   visiblename: trzsz-ssh
-  version: 0.1.24
+  version: 0.1.29
   origversion: null
-  status: outdated
+  status: newest
+  summary: SSH client designed as a drop-in replacement for the openssh client
+  maintainers:
+    - lhongxu@outlook.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: trzsz-ssh
+  visiblename: trzsz-ssh
+  version: 0.1.29
+  origversion: null
+  status: newest
   summary: SSH client designed as a drop-in replacement for the openssh client
   maintainers:
     - lhongxu@outlook.com
@@ -42,19 +53,20 @@
 - repo: nix_unstable
   srcname: trzsz-ssh
   visiblename: trzsz-ssh
-  version: 0.1.28
+  version: 0.1.29
   origversion: null
   status: newest
   summary: Highly OpenSSH-compatible client with extended features
   maintainers:
     - lhongxu@outlook.com
+    - lonnywong@qq.com
   licenses:
     - MIT
 - repo: termux
   srcname: trzsz-ssh
   binname: trzsz-ssh
   visiblename: trzsz-ssh
-  version: 0.1.28
+  version: 0.1.29
   origversion: null
   status: newest
   summary: An openssh client alternative

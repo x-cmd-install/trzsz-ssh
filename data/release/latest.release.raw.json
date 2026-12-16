@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8050444,
       "digest": "sha256:b8e4e838efcadb5559deaeeb4ecc9df43cee7642678507336d121520f7a8c59d",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_android_aarch64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2511,
       "digest": "sha256:745bc085ebe034eeb9356f595d398a4556b9e690500b94e8830360b5eb1663bd",
-      "download_count": 92,
+      "download_count": 93,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_checksums.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 7652340,
       "digest": "sha256:2af6b6d76b983fb695e22651537c11158f39f6dc17e537445bd86f3e5afb4390",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_aarch64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7880802,
       "digest": "sha256:5beb62991d3c7ea9b322fafd9c4b2e5baa9ca4c11b0e8a706c9475e0ec839d1e",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_aarch64.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7626698,
       "digest": "sha256:a9e2b3586cd7bbcce745be5bdfbe52d50a14cdc763aa7197f31c143f743b5ac1",
-      "download_count": 145,
+      "download_count": 147,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_aarch64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 8000672,
       "digest": "sha256:4a96dac397c0d972f62966e49ad97e98801391052ec1ba1f6c1c3b4d7fa6e655",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv6.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8228594,
       "digest": "sha256:ef2c6260488b6e789ed7415ede7a964c2d6a26175b8b0eff8c2d0a6ccdfe1486",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv6.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 7994528,
       "digest": "sha256:0046c219135827703dce98efb9f7a3abb2b35be98a5cfb3a1276d29cc20831c8",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv7.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 8217669,
       "digest": "sha256:85e7dc70769a981051ede0a79feec45954ae4cb35ad74ea380011f0e95f3ef7d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv7.rpm"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 8088208,
       "digest": "sha256:64ff8bb0c72d82b39561aa8eb7b1b25038fc4b7e32785fec005ffa92fea7d88b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_i386.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 8334888,
       "digest": "sha256:ddc4cf9ef6e9ba15f3b348df5d48670f31d6123c1760e3a13e11ca6a8ac012a5",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_i386.rpm"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 8000824,
       "digest": "sha256:5904738a0a14ffc9e27b4fabc6c78e408f6a910c6769acbb4b23e27cf9943a40",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_loong64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 8218409,
       "digest": "sha256:4b505ab7a5ec5af356d708110d53e4a9f33272e16fc1a997c363a6d86e117eea",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_loong64.rpm"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 8559854,
       "digest": "sha256:09bcfaef28249666d97666b4e042e9bcdd60e5cc5d10b10e39fd2dcebce4a85e",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_x86_64.deb"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 8850917,
       "digest": "sha256:fe8215fe8a5a3c646fe1db2aee2dc578f30f8321b95f596f20cb7839b3c7ef96",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:47Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_x86_64.rpm"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 8528130,
       "digest": "sha256:638a19d07798623dcb841fdf607f3440e4cb9d963150e9ad2dee92c8b91a198b",
-      "download_count": 655,
+      "download_count": 693,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_x86_64.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 7636346,
       "digest": "sha256:d417822ddb8f84a548a80ab1b174bbf4f25c41c17fc019e4a7b247b518f2e665",
-      "download_count": 92,
+      "download_count": 94,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_windows_aarch64.zip"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 8305691,
       "digest": "sha256:d097d043f0140499f4a205b33336fcb9475806f88843933933f87a98f8f380c7",
-      "download_count": 93,
+      "download_count": 98,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_windows_i386.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 8671219,
       "digest": "sha256:8243cae788eb0b4daee4c99514699a0974545b9d1952a7aad2bb016f93992ed2",
-      "download_count": 663,
+      "download_count": 686,
       "created_at": "2026-12-06T01:28:45Z",
       "updated_at": "2026-12-06T01:28:46Z",
       "browser_download_url": "https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_windows_x86_64.zip"
