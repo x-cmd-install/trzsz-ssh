@@ -36,22 +36,22 @@ Total: **22,025** lines of code across **90** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,818 · **Forks**: 164 · **Open issues**: 256 · **Contributors**: 24
+- **Stars**: 2,817 · **Forks**: 165 · **Open issues**: 256 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 24 · **Open PRs**: 1 · **Closed issues**: 227 · **Open issues**: 29 · **Commits**: 385
+- **Releases**: 30 · **Merged PRs**: 24 · **Open PRs**: 2 · **Closed issues**: 227 · **Open issues**: 29 · **Commits**: 385
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 3 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-17 | 4 | 6 | 1 | 0 | 0 | 17 |
-| 90d | 2026-09-17 | 4 | 9 | 1 | 2 | 0 | 31 |
-| last180d | 2026-06-19 | 5 | 14 | 1 | 18 | 2 | 66 |
-| 360d | 2025-12-21 | 7 | 19 | 1 | 57 | 7 | 160 |
-| last720d | 2024-12-26 | 8 | 19 | 1 | 87 | 15 | 202 |
+| 30d | 2026-11-18 | 3 | 3 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-19 | 4 | 6 | 2 | 0 | 0 | 17 |
+| 90d | 2026-09-19 | 4 | 9 | 2 | 2 | 0 | 31 |
+| last180d | 2026-06-21 | 5 | 14 | 2 | 18 | 2 | 66 |
+| 360d | 2025-12-23 | 7 | 19 | 2 | 57 | 7 | 160 |
+| last720d | 2024-12-28 | 8 | 19 | 2 | 87 | 15 | 202 |
 
 ## Release assets
 
@@ -87,15 +87,6 @@ Total: **22,025** lines of code across **90** files in the top 5 languages.
 | [tssh_0.1.29_windows_i386.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_windows_i386.zip) | 7.9 MiB | `native/win/x64` |
 | [tssh_0.1.29_windows_x86_64.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_windows_x86_64.zip) | 8.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/trzsz-ssh). **5** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.1.29` | ✅ latest |
-| Nix unstable | `0.1.29` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for trzsz-ssh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `trzsz-ssh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +96,4 @@ Install metadata for trzsz-ssh lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:58:52Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:19:16Z._
