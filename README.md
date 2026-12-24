@@ -40,18 +40,18 @@ Total: **22,040** lines of code across **90** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 228 · **Open issues**: 28 · **Commits**: 386
+- **Releases**: 30 · **Merged PRs**: 25 · **Open PRs**: 2 · **Closed issues**: 228 · **Open issues**: 28 · **Commits**: 386
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 1 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-24 | 4 | 7 | 1 | 0 | 0 | 16 |
-| 90d | 2026-09-24 | 4 | 10 | 1 | 1 | 0 | 32 |
-| last180d | 2026-06-26 | 5 | 15 | 1 | 18 | 1 | 58 |
-| 360d | 2025-12-28 | 7 | 20 | 1 | 57 | 6 | 160 |
-| last720d | 2025-01-02 | 8 | 20 | 1 | 88 | 14 | 203 |
+| 30d | 2026-11-24 | 3 | 1 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-25 | 4 | 7 | 2 | 0 | 0 | 16 |
+| 90d | 2026-09-25 | 4 | 10 | 2 | 1 | 0 | 32 |
+| last180d | 2026-06-27 | 5 | 14 | 2 | 17 | 1 | 58 |
+| 360d | 2025-12-29 | 7 | 20 | 2 | 57 | 6 | 160 |
+| last720d | 2025-01-03 | 8 | 20 | 2 | 88 | 14 | 203 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for trzsz-ssh lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:29:24Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:37:36Z._
