@@ -14,11 +14,11 @@ x install trzsz-ssh
 
 ## Code insight
 
-Total: **22,040** lines of code across **90** files in the top 5 languages.
+Total: **22,100** lines of code across **90** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 22,002 | 2,856 | 3,278 | 86 |
+| Go | 22,062 | 2,859 | 3,286 | 86 |
 | Makefile | 38 | 0 | 9 | 1 |
 | Markdown | 0 | 1,837 | 834 | 3 |
 
@@ -31,27 +31,27 @@ Total: **22,040** lines of code across **90** files in the top 5 languages.
 ## Release
 
 - **Latest**: `dev` (2026-12-06)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-25
 - **Assets in release**: 29
 
 ## Popularity
 
-- **Stars**: 2,818 · **Forks**: 166 · **Open issues**: 256 · **Contributors**: 25
+- **Stars**: 2,819 · **Forks**: 167 · **Open issues**: 256 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 25 · **Open PRs**: 2 · **Closed issues**: 228 · **Open issues**: 28 · **Commits**: 386
+- **Releases**: 30 · **Merged PRs**: 26 · **Open PRs**: 2 · **Closed issues**: 228 · **Open issues**: 28 · **Commits**: 387
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 1 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-25 | 4 | 7 | 2 | 0 | 0 | 16 |
-| 90d | 2026-09-25 | 4 | 10 | 2 | 1 | 0 | 32 |
-| last180d | 2026-06-27 | 5 | 14 | 2 | 17 | 1 | 58 |
-| 360d | 2025-12-29 | 7 | 20 | 2 | 57 | 6 | 160 |
-| last720d | 2025-01-03 | 8 | 20 | 2 | 88 | 14 | 203 |
+| 30d | 2026-11-25 | 3 | 2 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-26 | 3 | 8 | 2 | 0 | 0 | 17 |
+| 90d | 2026-09-26 | 4 | 11 | 2 | 1 | 0 | 33 |
+| last180d | 2026-06-28 | 5 | 15 | 2 | 17 | 1 | 59 |
+| 360d | 2025-12-30 | 7 | 21 | 2 | 57 | 6 | 161 |
+| last720d | 2025-01-04 | 8 | 21 | 2 | 88 | 14 | 204 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for trzsz-ssh lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:37:36Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:48:01Z._
