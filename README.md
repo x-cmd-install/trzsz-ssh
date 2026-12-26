@@ -36,22 +36,22 @@ Total: **22,100** lines of code across **90** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,819 · **Forks**: 167 · **Open issues**: 256 · **Contributors**: 26
+- **Stars**: 2,819 · **Forks**: 166 · **Open issues**: 256 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 26 · **Open PRs**: 2 · **Closed issues**: 228 · **Open issues**: 28 · **Commits**: 387
+- **Releases**: 30 · **Merged PRs**: 25 · **Open PRs**: 2 · **Closed issues**: 228 · **Open issues**: 28 · **Commits**: 387
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 2 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-26 | 3 | 8 | 2 | 0 | 0 | 17 |
-| 90d | 2026-09-26 | 4 | 11 | 2 | 1 | 0 | 33 |
-| last180d | 2026-06-28 | 5 | 15 | 2 | 17 | 1 | 59 |
-| 360d | 2025-12-30 | 7 | 21 | 2 | 57 | 6 | 161 |
-| last720d | 2025-01-04 | 8 | 21 | 2 | 88 | 14 | 204 |
+| 30d | 2026-11-26 | 3 | 2 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-27 | 3 | 8 | 2 | 0 | 0 | 17 |
+| 90d | 2026-09-27 | 4 | 10 | 2 | 1 | 0 | 32 |
+| last180d | 2026-06-29 | 5 | 13 | 2 | 16 | 1 | 58 |
+| 360d | 2025-12-31 | 7 | 20 | 2 | 57 | 6 | 160 |
+| last720d | 2025-01-05 | 8 | 20 | 2 | 88 | 14 | 204 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for trzsz-ssh lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:48:01Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:29:38Z._
