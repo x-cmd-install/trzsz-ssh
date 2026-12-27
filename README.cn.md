@@ -14,13 +14,13 @@ x install trzsz-ssh
 
 ## 代码洞察
 
-合计: **22,100** 行代码（覆盖前 5 种语言、共 **90** 个文件）。
+合计: **22,178** 行代码（覆盖前 5 种语言、共 **91** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 22,062 | 2,859 | 3,286 | 86 |
-| Makefile | 38 | 0 | 9 | 1 |
-| Markdown | 0 | 1,837 | 834 | 3 |
+| Go | 22,132 | 2,862 | 3,296 | 86 |
+| Makefile | 46 | 0 | 11 | 1 |
+| Markdown | 0 | 2,439 | 1,023 | 4 |
 
 ## 源代码
 
@@ -30,62 +30,62 @@ x install trzsz-ssh
 
 ## 发布
 
-- **最新版本**: `dev` (2026-12-06)
-- **最近提交**: 2026-12-25
+- **最新版本**: `dev` (2026-12-26)
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 29 个
 
 ## 流行度
 
-- **Star**: 2,819 · **Fork**: 166 · **开放 issue**: 256 · **贡献者**: 25
+- **Star**: 2,821 · **Fork**: 168 · **开放 issue**: 257 · **贡献者**: 26
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 25 · **开放 PR**: 2 · **已关闭 issue**: 228 · **开放 issue**: 28 · **提交数**: 387
+- **发布数**: 31 · **已合并 PR**: 27 · **开放 PR**: 1 · **已关闭 issue**: 228 · **开放 issue**: 29 · **提交数**: 392
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 2 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-27 | 3 | 8 | 2 | 0 | 0 | 17 |
-| 90d | 2026-09-27 | 4 | 10 | 2 | 1 | 0 | 32 |
-| last180d | 2026-06-29 | 5 | 13 | 2 | 16 | 1 | 58 |
-| 360d | 2025-12-31 | 7 | 20 | 2 | 57 | 6 | 160 |
-| last720d | 2025-01-05 | 8 | 20 | 2 | 88 | 14 | 204 |
+| 30d | 2026-11-27 | 4 | 4 | 0 | 0 | 1 | 9 |
+| last60d | 2026-10-28 | 4 | 10 | 1 | 0 | 1 | 21 |
+| 90d | 2026-09-28 | 5 | 12 | 1 | 1 | 1 | 36 |
+| last180d | 2026-06-30 | 6 | 15 | 1 | 16 | 2 | 60 |
+| 360d | 2026-01-01 | 8 | 22 | 1 | 57 | 7 | 163 |
+| last720d | 2025-01-06 | 9 | 22 | 1 | 88 | 15 | 209 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [tssh_0.1.29_android_aarch64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_android_aarch64.tar.gz) | 7.7 MiB | `native/linux/arm64` |
-| [tssh_0.1.29_checksums.txt](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_checksums.txt) | 2.5 KiB | `other` |
-| [tssh_0.1.29_freebsd_aarch64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_freebsd_aarch64.tar.gz) | 7.2 MiB | `native/linux/arm64` |
-| [tssh_0.1.29_freebsd_x86_64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_freebsd_x86_64.tar.gz) | 8.1 MiB | `native/linux/x64` |
-| [tssh_0.1.29_linux_aarch64.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_aarch64.deb) | 7.3 MiB | `native/linux/arm64` |
-| [tssh_0.1.29_linux_aarch64.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_aarch64.rpm) | 7.5 MiB | `native/linux/arm64` |
-| [tssh_0.1.29_linux_aarch64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_aarch64.tar.gz) | 7.3 MiB | `native/linux/arm64` |
-| [tssh_0.1.29_linux_armv6.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv6.deb) | 7.6 MiB | `native/linux/arm` |
-| [tssh_0.1.29_linux_armv6.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv6.rpm) | 7.8 MiB | `native/linux/arm` |
-| [tssh_0.1.29_linux_armv6.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv6.tar.gz) | 7.6 MiB | `native/linux/arm` |
-| [tssh_0.1.29_linux_armv7.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv7.deb) | 7.6 MiB | `native/linux/arm` |
-| [tssh_0.1.29_linux_armv7.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv7.rpm) | 7.8 MiB | `native/linux/arm` |
-| [tssh_0.1.29_linux_armv7.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_armv7.tar.gz) | 7.6 MiB | `native/linux/arm` |
-| [tssh_0.1.29_linux_i386.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_i386.deb) | 7.7 MiB | `native/linux/x86` |
-| [tssh_0.1.29_linux_i386.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_i386.rpm) | 7.9 MiB | `native/linux/x86` |
-| [tssh_0.1.29_linux_i386.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_i386.tar.gz) | 7.7 MiB | `native/linux/x86` |
-| [tssh_0.1.29_linux_loong64.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_loong64.deb) | 7.6 MiB | `other` |
-| [tssh_0.1.29_linux_loong64.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_loong64.rpm) | 7.8 MiB | `other` |
-| [tssh_0.1.29_linux_loong64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_loong64.tar.gz) | 7.6 MiB | `native/unknown` |
-| [tssh_0.1.29_linux_x86_64.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_x86_64.deb) | 8.2 MiB | `native/linux/x64` |
-| [tssh_0.1.29_linux_x86_64.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_x86_64.rpm) | 8.4 MiB | `native/linux/x64` |
-| [tssh_0.1.29_linux_x86_64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_linux_x86_64.tar.gz) | 8.1 MiB | `native/linux/x64` |
-| [tssh_0.1.29_macos_aarch64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_macos_aarch64.tar.gz) | 7.6 MiB | `native/darwin/arm64` |
-| [tssh_0.1.29_macos_x86_64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_macos_x86_64.tar.gz) | 8.3 MiB | `native/darwin/x64` |
-| [tssh_0.1.29_win7_i386.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_win7_i386.zip) | 7.8 MiB | `other` |
-| [tssh_0.1.29_win7_x86_64.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_win7_x86_64.zip) | 8.2 MiB | `other` |
-| [tssh_0.1.29_windows_aarch64.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_windows_aarch64.zip) | 7.3 MiB | `native/win/arm64` |
-| [tssh_0.1.29_windows_i386.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_windows_i386.zip) | 7.9 MiB | `native/win/x64` |
-| [tssh_0.1.29_windows_x86_64.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.29/tssh_0.1.29_windows_x86_64.zip) | 8.3 MiB | `native/win/x64` |
+| [tssh_0.1.30_android_aarch64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_android_aarch64.tar.gz) | 8.1 MiB | `native/linux/arm64` |
+| [tssh_0.1.30_checksums.txt](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_checksums.txt) | 2.5 KiB | `other` |
+| [tssh_0.1.30_freebsd_aarch64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_freebsd_aarch64.tar.gz) | 7.6 MiB | `native/linux/arm64` |
+| [tssh_0.1.30_freebsd_x86_64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_freebsd_x86_64.tar.gz) | 8.5 MiB | `native/linux/x64` |
+| [tssh_0.1.30_linux_aarch64.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_aarch64.deb) | 7.7 MiB | `native/linux/arm64` |
+| [tssh_0.1.30_linux_aarch64.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_aarch64.rpm) | 7.9 MiB | `native/linux/arm64` |
+| [tssh_0.1.30_linux_aarch64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_aarch64.tar.gz) | 7.7 MiB | `native/linux/arm64` |
+| [tssh_0.1.30_linux_armv6.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_armv6.deb) | 8.0 MiB | `native/linux/arm` |
+| [tssh_0.1.30_linux_armv6.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_armv6.rpm) | 8.3 MiB | `native/linux/arm` |
+| [tssh_0.1.30_linux_armv6.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_armv6.tar.gz) | 8.0 MiB | `native/linux/arm` |
+| [tssh_0.1.30_linux_armv7.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_armv7.deb) | 8.0 MiB | `native/linux/arm` |
+| [tssh_0.1.30_linux_armv7.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_armv7.rpm) | 8.2 MiB | `native/linux/arm` |
+| [tssh_0.1.30_linux_armv7.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_armv7.tar.gz) | 8.0 MiB | `native/linux/arm` |
+| [tssh_0.1.30_linux_i386.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_i386.deb) | 8.1 MiB | `native/linux/x86` |
+| [tssh_0.1.30_linux_i386.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_i386.rpm) | 8.4 MiB | `native/linux/x86` |
+| [tssh_0.1.30_linux_i386.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_i386.tar.gz) | 8.1 MiB | `native/linux/x86` |
+| [tssh_0.1.30_linux_loong64.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_loong64.deb) | 8.0 MiB | `other` |
+| [tssh_0.1.30_linux_loong64.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_loong64.rpm) | 8.3 MiB | `other` |
+| [tssh_0.1.30_linux_loong64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_loong64.tar.gz) | 8.0 MiB | `native/unknown` |
+| [tssh_0.1.30_linux_x86_64.deb](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_x86_64.deb) | 8.6 MiB | `native/linux/x64` |
+| [tssh_0.1.30_linux_x86_64.rpm](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_x86_64.rpm) | 8.9 MiB | `native/linux/x64` |
+| [tssh_0.1.30_linux_x86_64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_linux_x86_64.tar.gz) | 8.6 MiB | `native/linux/x64` |
+| [tssh_0.1.30_macos_aarch64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_macos_aarch64.tar.gz) | 8.1 MiB | `native/darwin/arm64` |
+| [tssh_0.1.30_macos_x86_64.tar.gz](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_macos_x86_64.tar.gz) | 8.8 MiB | `native/darwin/x64` |
+| [tssh_0.1.30_win7_i386.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_win7_i386.zip) | 8.2 MiB | `other` |
+| [tssh_0.1.30_win7_x86_64.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_win7_x86_64.zip) | 8.6 MiB | `other` |
+| [tssh_0.1.30_windows_aarch64.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_windows_aarch64.zip) | 7.7 MiB | `native/win/arm64` |
+| [tssh_0.1.30_windows_i386.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_windows_i386.zip) | 8.3 MiB | `native/win/x64` |
+| [tssh_0.1.30_windows_x86_64.zip](https://github.com/trzsz/trzsz-ssh/releases/download/v0.1.30/tssh_0.1.30_windows_x86_64.zip) | 8.7 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -96,4 +96,4 @@ trzsz-ssh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:29:38Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:21:34Z._
