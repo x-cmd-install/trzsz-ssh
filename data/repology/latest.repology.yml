@@ -2,8 +2,8 @@
   srcname: trzsz-ssh
   binname: trzsz-ssh
   visiblename: trzsz-ssh
-  version: 0.1.26
-  origversion: 0.1.26-1
+  version: 0.1.29
+  origversion: 0.1.29-1
   status: outdated
   summary: Drop-in openssh client replacement with login prompt, trzsz, zmodem (rz/sz) and udp mode
   maintainers:
@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: trzsz-ssh
   visiblename: trzsz-ssh
-  version: 0.1.29
+  version: 0.1.30
   origversion: null
   status: newest
   summary: Highly OpenSSH-compatible client with extended features
@@ -33,7 +33,7 @@
   visiblename: trzsz-ssh
   version: 0.1.29
   origversion: null
-  status: newest
+  status: outdated
   summary: SSH client designed as a drop-in replacement for the openssh client
   maintainers:
     - lhongxu@outlook.com
@@ -44,7 +44,7 @@
   visiblename: trzsz-ssh
   version: 0.1.29
   origversion: null
-  status: newest
+  status: outdated
   summary: SSH client designed as a drop-in replacement for the openssh client
   maintainers:
     - lhongxu@outlook.com
@@ -55,7 +55,7 @@
   visiblename: trzsz-ssh
   version: 0.1.29
   origversion: null
-  status: newest
+  status: outdated
   summary: Highly OpenSSH-compatible client with extended features
   maintainers:
     - lhongxu@outlook.com
@@ -66,9 +66,21 @@
   srcname: trzsz-ssh
   binname: trzsz-ssh
   visiblename: trzsz-ssh
-  version: 0.1.29
+  version: 0.1.30
   origversion: null
   status: newest
   summary: An openssh client alternative
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: trzsz-ssh
+  binname: trzsz-ssh
+  visiblename: trzsz-ssh
+  version: 0.1.29
+  origversion: 0.1.29-1
+  status: outdated
+  summary: Drop-in openssh client replacement with login prompt, trzsz, zmodem (rz/sz) and udp mode
+  maintainers:
+    - giovani_geek@aur
+  licenses:
+    - MIT
