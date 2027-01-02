@@ -1,0 +1,112 @@
+about:
+  description: "trzsz-ssh ( tssh ) is an ssh client designed as a drop-in replacement for the openssh client. It aims to provide complete compatibility with openssh, mirroring all its features, while also offering additional useful features. Such as login prompt, batch login, remember password, automated interaction, trzsz, zmodem(rz/sz), udp mode like mosh, etc."
+  license: MIT
+  homepage: https://trzsz.github.io/tssh
+  head: 4b06171
+  archived: false
+  latestVersion: "dev"
+  latestRelease: "v0.1.30"
+  latestPrerelease: "dev"
+  collectedAt: 2027-01-02T06:57:01Z
+timeline:
+  created: 2023-05-21
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2026-12-26
+  lastPrerelease: 2027-01-01
+popularity:
+  star: 2823
+  watcher: 15
+  fork: 169
+  release: 31
+  contributor: 26
+  pullRequest: 40
+  issue: 258
+language:
+  Go: 1069674
+  Roff: 40775
+  Makefile: 1151
+totalBytes: 1111600
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 4
+    openPR: 0
+    closedIssue: 0
+    openIssue: 2
+    commit: 11
+  last60d:
+    since: 2026-11-03
+    release: 4
+    mergedPR: 9
+    openPR: 0
+    closedIssue: 0
+    openIssue: 2
+    commit: 23
+  last90d:
+    since: 2026-10-04
+    release: 5
+    mergedPR: 13
+    openPR: 0
+    closedIssue: 1
+    openIssue: 2
+    commit: 38
+  last180d:
+    since: 2026-07-06
+    release: 6
+    mergedPR: 16
+    openPR: 0
+    closedIssue: 15
+    openIssue: 3
+    commit: 62
+  last360d:
+    since: 2026-01-07
+    release: 8
+    mergedPR: 23
+    openPR: 0
+    closedIssue: 57
+    openIssue: 8
+    commit: 165
+  last720d:
+    since: 2025-01-12
+    release: 9
+    mergedPR: 23
+    openPR: 0
+    closedIssue: 88
+    openIssue: 15
+    commit: 211
+total:
+  release: 31
+  mergedPR: 28
+  openPR: 0
+  closedIssue: 228
+  openIssue: 30
+  commit: 394
+---
+path: /home/runner/.x-repo/github.com/trzsz/trzsz-ssh
+collectedAt: 2027-01-02T06:57:01Z
+loc:
+  Go:
+    code: 28599
+    comments: 3883
+    blanks: 4757
+    files: 101
+  Makefile:
+    code: 46
+    comments: 0
+    blanks: 11
+    files: 1
+  Markdown:
+    code: 0
+    comments: 2542
+    blanks: 1055
+    files: 4
+total:
+  code: 28740
+  comments: 6427
+  blanks: 5827
+  files: 106
+---
+
+---
